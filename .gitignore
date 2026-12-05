@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.local
+*.local.*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
