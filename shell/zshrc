@@ -42,6 +42,13 @@ if (( $+commands[fzf] )); then
     source <(fzf --zsh)
   elif [[ -r "$HOME/.fzf.zsh" ]]; then
     source "$HOME/.fzf.zsh"
+  elif [[ $OSTYPE == linux* ]]; then
+    # Ubuntu 24.04 packages shell integration separately from the executable.
+    for fzf_script in completion key-bindings; do
+      fzf_file="/usr/share/doc/fzf/examples/$fzf_script.zsh"
+      [[ ! -r "$fzf_file" ]] || source "$fzf_file"
+    done
+    unset fzf_file fzf_script
   fi
 fi
 

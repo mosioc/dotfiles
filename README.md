@@ -5,6 +5,10 @@ and all three platforms (Git, VS Code, and Neovim). See the
 [Mac inventory](docs/mac-inventory.md) for what came from this Mac and which
 settings belong with each machine.
 
+- [Ubuntu setup](ubuntu/README.md) includes the APT package list and language
+  tooling.
+- [Project templates](templates/README.md) cover JavaScript, TypeScript, and Python.
+
 Use a current Git when cloning this repository. On this Mac, Apple Git at
 `/usr/bin/git` can open its SHA-256 object format.
 
@@ -40,8 +44,8 @@ The login file finds Homebrew on Intel and Apple Silicon. Keep mirrors in
 The interactive shell uses nvm when installed. Set the default with
 `nvm alias default <installed-version>` and verify `node -v` in a new terminal.
 For fzf, the shell prefers `fzf --zsh` and falls back to `~/.fzf.zsh` with older
-releases. The Git, `z`, sudo, extract and colored-man-pages plugins come from
-Oh My Zsh.
+releases, then checks the packaged Ubuntu integration. The Git, `z`, sudo,
+extract and colored-man-pages plugins come from Oh My Zsh.
 
 ### OpenGL launchers on macOS
 
