@@ -1,0 +1,38 @@
+{
+  "conform.nvim": {
+    "branch": "master",
+    "commit": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82"
+  },
+  "gitsigns.nvim": {
+    "branch": "main",
+    "commit": "3a807e2df9b8cf65997d49d41842d6229b484eed"
+  },
+  "lazy.nvim": {
+    "branch": "main",
+    "commit": "85c7ff3711b730b4030d03144f6db6375044ae82"
+  },
+  "nvim-lspconfig": {
+    "branch": "master",
+    "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731"
+  },
+  "nvim-treesitter": {
+    "branch": "main",
+    "commit": "d3b72927d068ca6d30a7e2abf2eea660a14414a9"
+  },
+  "oil.nvim": {
+    "branch": "master",
+    "commit": "b01b38ee78db96404c139f6c8f50a44be55fe66e"
+  },
+  "plenary.nvim": {
+    "branch": "master",
+    "commit": "74b06c6c75e4eeb3108ec01852001636d85a932b"
+  },
+  "solarized.nvim": {
+    "branch": "main",
+    "commit": "a8085e29883ddcfb39bd46197eb32ef00df05368"
+  },
+  "telescope.nvim": {
+    "branch": "master",
+    "commit": "1e1bab730218eaf97fce743be3f56e51075928ac"
+  }
+}

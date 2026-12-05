@@ -1,0 +1,28 @@
+[project]
+name = "python-project"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "basedpyright",
+    "black",
+    "pytest",
+    "ruff",
+]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+extend-exclude = ["build", "dist"]
+
+[tool.ruff.lint]
+extend-select = ["I", "UP"]
+
+[tool.basedpyright]
+typeCheckingMode = "standard"
+venvPath = "."
+venv = ".venv"
