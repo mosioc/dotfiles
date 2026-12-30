@@ -1,0 +1,9 @@
+# Client-side template. Replace the sample values in your private SSH config.
+Host example-server
+    HostName server.example.invalid
+    User example-user
+    IdentityFile ~/.ssh/example_key
+    IdentitiesOnly yes
+    AddKeysToAgent yes
+    ServerAliveInterval 60
+    ServerAliveCountMax 3

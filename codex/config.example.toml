@@ -1,0 +1,13 @@
+# Merge individual preferences into the corresponding sections of config.toml.
+model_reasoning_effort = "high"
+service_tier = "default"
+
+[analytics]
+enabled = false
+
+[features]
+memories = true
+
+[memories]
+generate_memories = true
+use_memories = true

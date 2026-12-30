@@ -4,8 +4,19 @@ Thumbs.db
 *.bak
 *.local
 *.local.*
+# Public Fail2ban templates use the upstream .local suffix.
+!/linux/server/fail2ban/jail.local
+!/linux/server/fail2ban/jail.d/90-repeat-bans.local
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+
+# Private agent state and server profiles
+/.codex/
+/.ssh/
+/codex/*
+!/codex/config.example.toml
+/linux/ssh_config
+/linux/hosts/
