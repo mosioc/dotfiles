@@ -1,5 +1,7 @@
 # Ubuntu setup
 
+For a remote host, start with the [Linux first-login checklist](../linux/README.md).
+
 Use this checklist on Ubuntu 24.04 LTS or 26.04 LTS. Run the package command from
 the root of the dotfiles checkout. Review [the APT package list](packages.txt)
 first. Packages such as fzf come from the standard Ubuntu Universe repository.

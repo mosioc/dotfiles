@@ -1,0 +1,5 @@
+# Optional. Apply escalation to the SSH jail only.
+[sshd]
+bantime.increment = true
+bantime.factor = 2
+bantime.maxtime = 24h

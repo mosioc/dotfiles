@@ -5,12 +5,31 @@ and all three platforms (Git, VS Code, and Neovim). See the
 [Mac inventory](docs/mac-inventory.md) for what came from this Mac and which
 settings belong with each machine.
 
+- [Ubuntu server configuration](linux/server/README.md) includes Fail2ban,
+  journald, OpenSSH, UFW defaults and an optional manual update policy.
+- [Linux server first login](linux/README.md) covers SSH client settings,
+  access checks and a lightweight Bash and Zsh profile.
+- [Agent instructions](AGENTS.md) cover engineering decisions and verification.
+  See [worked design examples](docs/design-patterns.md) for concrete cases.
+  See [Codex preferences](#codex-preferences) for personal setup.
 - [Ubuntu setup](ubuntu/README.md) includes the APT package list and language
   tooling.
 - [Project templates](templates/README.md) cover JavaScript, TypeScript, and Python.
 
 Use a current Git when cloning this repository. On this Mac, Apple Git at
 `/usr/bin/git` can open its SHA-256 object format.
+
+## Codex preferences
+
+Review [AGENTS.md](AGENTS.md) and merge the rules you want across projects into
+`~/.codex/AGENTS.md` or the equivalent under `CODEX_HOME`. Keep repository
+decisions in the relevant checkout. See [instruction discovery](https://developers.openai.com/codex/guides/agents-md/).
+
+Merge selected keys from [the settings example](codex/config.example.toml) into
+your user `config.toml`. Place top-level keys before the first table and edit
+existing tables in place. The example enables memory generation and use for
+future sessions. Keep machine trust, account connections and credentials local.
+See the [configuration reference](https://developers.openai.com/codex/config-reference/).
 
 ## Zsh on macOS and Linux
 
